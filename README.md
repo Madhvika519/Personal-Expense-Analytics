@@ -72,7 +72,6 @@ Dashboard Features
 
 Visualizations Used
 
-- KPI Cards
 - Bar Charts
 - Pie Charts
 - Donut Charts
@@ -99,4 +98,4 @@ This project demonstrates how Power BI can transform personal finance data into 
 
 ## Dashboard Preview
 
-![Dashboard](Screenshots/expense_dashboard.png)
+![Dashboard](expense_dashboard.png)
